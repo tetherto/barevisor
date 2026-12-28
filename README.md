@@ -2,6 +2,9 @@
 
 Cross-platform sandboxed VMs for Node and Bare.
 
+> [!WARNING]
+> Note that this an experimental module, not ready for production use. There is likely bugs or other issues.
+
 Spin up a lightweight guest, run commands in it, stream data in and out over a host-to-guest port, and tear it down — for running untrusted or platform-specific code (Python packages, network simulations, build steps) from tests and tools.
 
 The default export boots an Alpine Linux guest, which is what `exec`, the agent and the sandbox are built around. `image` also takes a `{ disk }` of your own with `agent: false`, which boots whatever the host hypervisor can without the in-guest conveniences.
